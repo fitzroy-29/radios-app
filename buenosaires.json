@@ -1,0 +1,275 @@
+[
+  {
+    "id": "Aspen",
+    "name": "Aspen 102.3",
+    "provincia": "Buenos Aires",
+    "url": "https://27413.live.streamtheworld.com/ASPEN.mp3",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/269/fm-aspen-1023.54a62478.png"
+  },
+  {
+    "id": "Rock and Pop",
+    "name": "Rock and Pop",
+    "provincia": "Buenos Aires",
+    "url": "https://24403.live.streamtheworld.com/ROCKANDPOPAAC_SC",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/744/fm-rock-pop.32c080fd.jpg"
+  },
+  {
+    "id": "La Red AM",
+    "name": "La Red AM 910",
+    "provincia": "Buenos Aires",
+    "url": "https://19253.live.streamtheworld.com/LA_RED_AM910AAC_SC",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/295/la-red-am.94f5f9be.jpg"
+  },
+  {
+    "id": "Radio Rivadavia",
+    "name": "Radio Rivadavia",
+    "provincia": "Buenos Aires",
+    "url": "https://24493.live.streamtheworld.com/RIVADAVIA_SC",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlmtxMVM4cvdb9p494IBh-7tMvPX7m_aL1zw&s"
+  },
+  {
+    "id": "Urbana Play",
+    "name": "Urbana Play 104.3 FM",
+    "provincia": "Buenos Aires",
+    "url": "https://cdn.instream.audio/:9660/stream",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwQ7-Pryi97u5FYI-blUYmq0FD2Ku1_yGfug&s"
+  },
+  {
+    "id": "Blue FM",
+    "name": "Blue FM",
+    "provincia": "Buenos Aires",
+    "url": "https://26643.live.streamtheworld.com/BLUE_FM_100_7_SC",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR07IMRuh5A7fbwFjyGvaHFb6T83IsqsiW8JA&s"
+  },
+  {
+    "id": "Radio 10",
+    "name": "Radio 10",
+    "provincia": "Buenos Aires",
+    "url": "https://radio10.stweb.tv/radio10/live/playlist.m3u8",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSVXP3JsVkG1Ox-MbbW_iKWizI0OKSIZjEeMw&s"
+  },
+  {
+    "id": "Los 40",
+    "name": "Los 40 Principales",
+    "provincia": "Buenos Aires",
+    "url": "https://edge01.radiohdvivo.com/los40",
+    "logo": "https://myradioenvivo.ar/public/uploads/radio_img/los40-argentina/play_250_250.webp"
+  },
+  {
+    "id": "Radio Con Vos",
+    "name": "Radio Con Vos",
+    "provincia": "Buenos Aires",
+    "url": "https://server1.stweb.tv/rcvos/live/playlist.m3u8",
+    "logo": "https://yt3.googleusercontent.com/T0kc3wJIrewoTiJTESM7Pkk0VeGSy04fSiwexJDD6MLVL9z8i2WnT4YX7vhlLtPzVOkCaZM2_A=s900-c-k-c0x00ffffff-no-rj"
+  },
+  {
+    "id": "Radio Diney",
+    "name": "Radio Diney",
+    "provincia": "Buenos Aires",
+    "url": "https://26673.live.streamtheworld.com/DISNEY_ARG_BA_SC",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZVGSoFNL6QtWsmBd2-hjG57XTDQOWjr2a7Q&s"
+  },
+  {
+    "id": "Radio POP",
+    "name": "Radio POP 101.5",
+    "provincia": "Buenos Aires",
+    "url": "https://popradio.stweb.tv/popradio/live/playlist.m3u8",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQzav0AY6SVwdEBGoZNFfywtOuK5oo12VGRVg&s"
+  },
+  {
+    "id": "Continental",
+    "name": "Continental 590 AM",
+    "provincia": "Buenos Aires",
+    "url": "https://edge02.radiohdvivo.com/continental",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmuMQzAGlESVFUH_jc2jYp-B1UTklxYzB_ZA&s"
+  },
+  {
+    "id": "Mega",
+    "name": "Mega 98.3",
+    "provincia": "Buenos Aires",
+    "url": "https://mega.stweb.tv/mega983/live/playlist.m3u8",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0dVoDLtWO0K7pUEijkLMkz8DL8PLcvqG42g&s"
+  },
+  {
+    "id": "La Nacion",
+    "name": "La Nacion 104.9",
+    "provincia": "Buenos Aires",
+    "url": "https://edge02.radiohdvivo.com/ln1049",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRFnXBgW599uAtvSbCwIaUED9xytg4A3Ex2tw&s"
+  },
+  {
+    "id": "El Destape",
+    "name": "El Destape",
+    "provincia": "Buenos Aires",
+    "url": "https://ipanel.instream.audio/8004/stream",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDMQqxc1ZbtOySu7Sir4-fBOo-a6xX5-mKTg&s"
+  },
+  {
+    "id": "D Sports",
+    "name": "D Sports",
+    "provincia": "Buenos Aires",
+    "url": "https://26583.live.streamtheworld.com/DSPORTSRADIOAAC_SC",
+    "logo": "https://yt3.googleusercontent.com/TMzi1CE7Cg1HUYJbbYfGSgAVKzYrEPztlDflq6x170GGq53c1Yxv_JAs10QjdHeQ6fiW99hSHg=s900-c-k-c0x00ffffff-no-rj"
+  },
+  {
+    "id": "Metro",
+    "name": "Metro 95.1",
+    "provincia": "Buenos Aires",
+    "url": "https://24443.live.streamtheworld.com/METRO.mp3",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7lZKLuwNUwvHd1suFf0BuM8B9q5wG2jeE-A&s"
+  },
+  {
+    "id": "Vale",
+    "name": "Vale 97.5",
+    "provincia": "Buenos Aires",
+    "url": "https://vale.stweb.tv/vale/live/playlist.m3u8",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTLqo1fWpOcQHnScMCjNni-p286BSEMhgsraA&s"
+  },
+  {
+    "id": "Somos Radio",
+    "name": "Somos Radio AM 530",
+    "provincia": "Buenos Aires",
+    "url": "http://cdn.instream.audio:9288/stream",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMg_-uill1Jxwuf9Nn2NdrHrKIBMa8PMTHNw&s"
+  },
+  {
+    "id": "Horizonte",
+    "name": "Horizonte 101.9",
+    "provincia": "Buenos Aires",
+    "url": "https://jireh-1-hls-audio-br-isp.dps.live/hls-audio/4e252a65837b69e349d5d8c1033152b4/hztear/playlist/manifest/gotardisz/audio/now/livestream1.m3u8?dpssid=b2436977389699776e12477e&sid=ba5t1l1xb2728101081699776e12477c&ndvc=1",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQNOqI4J0MIMTPjbjWFgWfY0K1Yjt2xCjZOIw&s"
+  },
+  {
+    "id": "Latina",
+    "name": "Latina 101.1",
+    "provincia": "Buenos Aires",
+    "url": "https://stream-gtlc.telecentro.net.ar/hls/latinatvhls/0/playlist.m3u8",
+    "logo": "https://play-lh.googleusercontent.com/1Hecbx-dy8zEaCx5mZMOJ4cKuLqA1mdjW9huaDWq7m6BwYDO6vKH0cHuQ61GZT3nko_vLexD1kheUMPqZAjD0g=w600-h300-pc0xffffff-pd"
+  },
+  {
+    "id": "Splendid",
+    "name": "Splendid AM 990",
+    "provincia": "Buenos Aires",
+    "url": "https://27593.live.streamtheworld.com/AM990AAC_SC",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSSBVqLKBMgtjZFfYwTNvR52Y9EhYUzq13mA&s"
+  },
+  {
+    "id": "La 750",
+    "name": "La 750 AM",
+    "provincia": "Buenos Aires",
+    "url": "https://26573.live.streamtheworld.com/AM750AAC_SC",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTA_arf8foWgMwGUuaS4ZZ5UaysxP0FnBea_w&s"
+  },
+  {
+    "id": "Radio Clasica",
+    "name": "Radio Clasica",
+    "provincia": "Buenos Aires",
+    "url": "https://radioclasica.radioca.st/stream",
+    "logo": "https://static.mytuner.mobi/media/radios-150px/798/radio-clasica-argentina.604642bc.png"
+  },
+  {
+    "id": "CNN Radio",
+    "name": "CNN Radio Argentina",
+    "provincia": "Buenos Aires",
+    "url": "https://unlimited2-ar.dps.live/cnn-ar/aac/icecast.audio",
+    "logo": "https://static.mytuner.mobi/media/radios-150px/191/cnn-radio-argentina.ac6340d7.jpg"
+  },
+  {
+    "id": "Radio de los Lentos",
+    "name": "Radio de los Lentos",
+    "provincia": "Buenos Aires",
+    "url": "https://01.solumedia.com.ar:7828/stream",
+    "logo": "https://static.mytuner.mobi/media/radios-150px/406/la-radio-de-los-lentos.22cc038a.jpg"
+  },
+  {
+    "id": "Romanticas del Recuerdo",
+    "name": "Romanticas del Recuerdo",
+    "provincia": "Buenos Aires",
+    "url": "https://stream-158.zeno.fm/urmfkad2em0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ1cm1ma2FkMmVtMHV2IiwiaG9zdCI6InN0cmVhbS0xNTguemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjlIUHY3Z1psVHFTR0pfdjVuMW1xSEEiLCJpYXQiOjE3NzE1MzU5OTYsImV4cCI6MTc3MTUzNjA1Nn0.Ex7hUalR8pc6kIh_u7FroDugosKt5UfHUxwmr25o7Zg",
+    "logo": "https://static.mytuner.mobi/media/radios-150px/009/romanticas-del-recuerdo.b7c7af50.png"
+  },
+  {
+    "id": "Rock Nacional",
+    "name": "Rock Nacional",
+    "provincia": "Buenos Aires",
+    "url": "https://ec3.yesstreaming.net:4505/stream",
+    "logo": "https://static.mytuner.mobi/media/radios-150px/170/rock-nacional-argentina.69bea1f7.jpg"
+  },
+  {
+    "id": "Radio One",
+    "name": "Radio One 103.7",
+    "provincia": "Córdoba",
+    "url": "https://one.stweb.tv/one/live/playlist.m3u8",
+    "logo": "https://static.mytuner.mobi/media/radios-150px/839/radio-one-1037-fm.a28f0058.png"
+  },
+  {
+    "id": "Mucha Radio",
+    "name": "Mucha Radio 94.7",
+    "provincia": "Buenos Aires",
+    "url": "https://24463.live.streamtheworld.com/MUCHA_RADIO.mp3",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTJmNzmwsjP_Lbtv6oSHHVc3AzVmVp7pZIzmQ&s"
+  },
+  {
+    "id": "Vorterix",
+    "name": "Vorterix",
+    "provincia": "Buenos Aires",
+    "url": "https://ice2.edge-apps.net/radio1_high-20057.audio",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRQPAHBjAQeHhWGqDhpEwk_UEVtFyAPuOYU3g&s"
+  },
+  {
+    "id": "Radio Nacional Folklore",
+    "name": "Radio Nacional Folklore",
+    "provincia": "Buenos Aires",
+    "url": "http://sa.mp3.icecast.magma.edge-access.net:7200/sc_rad38",
+    "logo": "https://static.mytuner.mobi/media/radios-150px/252/radio-nacional-folklorica-987-fm.c5a3065f.png"
+  },
+  {
+    "id": "Rock 93.7 FM",
+    "name": "Rock 93.7 FM",
+    "provincia": "Buenos Aires",
+    "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad39",
+    "logo": "https://static.mytuner.mobi/media/radios-150px/474/radio-nacional-rock-937-fm.ef5a14dd.png"
+  },
+  {
+    "id": "Salsa Merengue",
+    "name": "Salsa con Merengue",
+    "provincia": "Buenos Aires",
+    "url": "https://stream-178.zeno.fm/1art6szey4zuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIxYXJ0NnN6ZXk0enV2IiwiaG9zdCI6InN0cmVhbS0xNzguemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkxuY3VzSG5ZUVRDNlZhZ28ySklGMlEiLCJpYXQiOjE3NzE1Mzc1MDgsImV4cCI6MTc3MTUzNzU2OH0.CTAjQrIYHObwBuHGH1z72PsOKeey8vZSKzKfEnIJluE",
+    "logo": "https://static.mytuner.mobi/media/radios-150px/013/rasec-salsa-con-merengue.2acc1522.jpg"
+  },
+  {
+    "id": "Argentina 570 AM",
+    "name": "Argentina 570 AM",
+    "provincia": "Buenos Aires",
+    "url": "https://server.laradio.online:15224/live.mp3",
+    "logo": "https://static.mytuner.mobi/media/radios-150px/931/radio-argentina-570-am.b7fd0221.png"
+  },
+  {
+    "id": "La 100 Nogoyà",
+    "name": "La 100 Nogoyà",
+    "provincia": "Buenos Aires",
+    "url": "https://01.solumedia.com.ar:8712/stream",
+    "logo": "https://static.mytuner.mobi/media/radios-150px/692/la-100-nogoya.9e632559.jpg"
+  },
+  {
+    "id": "FM Pasion",
+    "name": "FM Pasion 102.7",
+    "provincia": "Buenos Aires",
+    "url": "https://cdn.instream.audio:9688/stream",
+    "logo": "https://static.mytuner.mobi/media/radios-150px/823/fm-pasion-argentina.f96ec14a.png"
+  },
+  {
+    "id": "Cumbia Ya!",
+    "name": "Cumbia Ya!",
+    "provincia": "Buenos Aires",
+    "url": "https://stream-153.zeno.fm/tcmvfd8c9e9uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJ0Y212ZmQ4YzllOXV2IiwiaG9zdCI6InN0cmVhbS0xNTMuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IkpwZk5pdnE2UWRXbmpqRXlrTUVlb3ciLCJpYXQiOjE3NzE1Mzg1MTIsImV4cCI6MTc3MTUzODU3Mn0.9Pehg7c6PPExA_LXAOq-QTgPVnUXiI86M7_aitM7deI",
+    "logo": "https://static.mytuner.mobi/media/radios-150px/076/cumbia-ya-radio.7428afe3.png"
+  },
+  {
+    "id": "Gardel Radio",
+    "name": "Gardel Radio",
+    "provincia": "Buenos Aires",
+    "url": "https://server.laradio.online/proxy/sergio_astelli?mp=/stream",
+    "logo": "https://static.mytuner.mobi/media/radios-150px/251/gardel-radio.0d41622e.jpg"
+  }
+]

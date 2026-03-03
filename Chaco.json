@@ -1,0 +1,149 @@
+[
+  {
+    "id": "Libertad FM",
+    "name": "Libertad FM 91.1",
+    "provincia": "Chaco",
+    "url": "https://cdn.instream.audio:9570/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/libertad-resistencia.png"
+  },
+  {
+    "id": "Facundo Quiroga",
+    "name": "Facundo Quiroga 95.9",
+    "provincia": "Chaco",
+    "url": "https://01.solumedia.com.ar:9038/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/facundo-resistencia.png"
+  },
+  {
+    "id": "Venus FM",
+    "name": "Venus FM 103.9",
+    "provincia": "Chaco",
+    "url": "https://streaming2.locucionar.com/proxy/radiovenus1039?mp=/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/venus-resistencia.png"
+  },
+  {
+    "id": "La Radio",
+    "name": "La Radio 104.7",
+    "provincia": "Chaco",
+    "url": "https://server.laradio.online/proxy/laradio1047?mp=/stream/1/",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/104-7-resistencia.png"
+  },
+  {
+    "id": "Génesis FM",
+    "name": "Génesis FM 103.7",
+    "provincia": "Chaco",
+    "url": "https://streaming.radiosenlinea.com.ar:10415/;",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/genesis-resistencia.png"
+  },
+  {
+    "id": "Fan FM",
+    "name": "Fan FM 96.9",
+    "provincia": "Chaco",
+    "url": "https://streaming5.locucionar.com/proxy/radiofan969?mp=/stream/1/",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/fan-fm.png"
+  },
+  {
+    "id": "Master FM!",
+    "name": "Master 89.9",
+    "provincia": "Chaco",
+    "url": "https://edge04.radiohdvivo.com/master899",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/master-resistencia.png"
+  },
+  {
+    "id": "LRA26 Nacional",
+    "name": "LRA26 Nacional 620 AM",
+    "provincia": "Chaco",
+    "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad26",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/nacional-resistencia.png"
+  },
+  {
+    "id": "Radio De La Ciudad",
+    "name": "Radio De La Ciudad 103.5",
+    "provincia": "Chaco",
+    "url": "https://cdn.instream.audio:8033/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/la-ciudad-resistencia.png"
+  },
+  {
+    "id": "Radio Cerrito",
+    "name": "Radio Cerrito 106.3",
+    "provincia": "Chaco",
+    "url": "https://cdn.instream.audio/:9045/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/cerrito-resistencia.png"
+  },
+  {
+    "id": "Radio Mocoví AM",
+    "name": "Radio Mocoví 800 AM",
+    "provincia": "Chaco",
+    "url": "https://cdn.instream.audio/:9548/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/mocovi-charata.png"
+  },
+  {
+    "id": "Radio Cordial",
+    "name": "Radio Cordial 99.7 FM",
+    "provincia": "Chaco",
+    "url": "https://ssl.radiosnethosting.com/index.php?port=9496",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/cordial-las-brenas.png"
+  },
+  {
+    "id": "Radio Norte",
+    "name": "Radio Norte 103.1 FM",
+    "provincia": "Chaco",
+    "url": "https://streaming2.locucionar.com/proxy/fmnorte?mp=/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/norte-chaco.png"
+  },
+  {
+    "id": "Radio Ciudad",
+    "name": "Radio Ciudad 92.3 FM",
+    "provincia": "Chaco",
+    "url": "https://radiociudad923.com:8002/stream/1/",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/ciudad-resistencia.png"
+  },
+  {
+    "id": "FM Sapucai",
+    "name": "Sapucai 89.5 FM",
+    "provincia": "Chaco",
+    "url": "https://ssl.radiosnethosting.com/index.php?port=9122/stream/1/",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/sapucai-resistencia.png"
+  },
+  {
+    "id": "Radio Universidad",
+    "name": "Radio Universidad 91.1 FM",
+    "provincia": "Chaco",
+    "url": "https://01.solumedia.com.ar:8336/stream/1/",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/universidad-resistencia.png"
+  },
+  {
+    "id": "Class FM Sáenz Peña",
+    "name": "Class FM 91.9",
+    "provincia": "Chaco",
+    "url": "https://server.radiostreaming.com.ar/8238/stream/1/",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/class-saenz-pena.png"
+  },
+  {
+    "id": "Radio Futuro",
+    "name": "Futuro 98.9 FM",
+    "provincia": "Chaco",
+    "url": "https://edge04.radiohdvivo.com/futuro989",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/748/radio-futuro-989-fm.91967b2e.png"
+  },
+  {
+    "id": "Radio Cristiana",
+    "name": "Radio Cristiana 89.7",
+    "provincia": "Chaco",
+    "url": "https://cristianafm.com.ar:8006/stream/1/",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/cristiana.png"
+  },
+  {
+    "id": "La Red FM",
+    "name": "La Red 92.9 FM",
+    "provincia": "Chaco",
+    "url": "https://turadioenvivo.com/proxy/saenzp/stream",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/082/la-red-fm.8f7cc320.png"
+  },
+  {
+    "id": "FM Gualamba",
+    "name": "FM Gualamba 93.7 FM",
+    "provincia": "Chaco",
+    "url": "https://ssl.radiosnethosting.com/index.php?port=9072",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/729/fm-gualamba.9a02690b.jpg"
+  }
+]

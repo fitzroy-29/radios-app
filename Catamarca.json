@@ -1,0 +1,149 @@
+[
+  {
+    "id": "BBN Radio",
+    "name": "BBN Radio",
+    "provincia": "Catamarca",
+    "url": "https://audio-edge-kef8b.ams.s.radiomast.io/475ebed1-595e-4717-b888-64fe8fc6b09f",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTv6ejGD5fOijTiF1YhK_lilj6G1M1rdzrkUA&s"
+  },
+  {
+    "id": "Radio Valle Viejo",
+    "name": "Radio Valle Viejo 104.1",
+    "provincia": "Catamarca",
+    "url": "https://stm2.livecastradio.com:9379/stream",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/668/radio-valle-viejo.eef259ed.jpg"
+  },
+  {
+    "id": "Radio Misiones",
+    "name": "Radio Misiones",
+    "provincia": "Catamarca",
+    "url": "https://iptv.ixfo.com.ar:30443/icecast/radiomisiones/playlist.m3u8",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/204/radio-misiones.9ca6f8ef.png"
+  },
+  {
+    "id": "FM Morena",
+    "name": "FM Morena 100.5",
+    "provincia": "Catamarca",
+    "url": "http://01.solumedia.com.ar:8502/stream",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/512/fm-morena-1005.2d15a818.png"
+  },
+  {
+    "id": "Achachay Radio",
+    "name": "Achachay Radio",
+    "provincia": "Catamarca",
+    "url": "https://server.radiostreaming.com.ar/8654/stream",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/634/achachay-radio.fcb05670.jpg"
+  },
+  {
+    "id": "Fun Streaming",
+    "name": "Fun Streaming",
+    "provincia": "Catamarca",
+    "url": "https://radio13.servidorderadio.net/9624/stream",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/219/fun-streaming.127d8e1f.png"
+  },
+  {
+    "id": "LITHIUM",
+    "name": "95.5 LITHIUM",
+    "provincia": "Catamarca",
+    "url": "https://streaming01.serverconnectinc.site:9888/stream",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/501/fm-lithium-999.f0022b2a.png"
+  },
+  {
+    "id": "Show Santa Maria",
+    "name": "Show Santa Maria",
+    "provincia": "Catamarca",
+    "url": "https://stream-176.zeno.fm/0pmkbbs8uwzuv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiIwcG1rYmJzOHV3enV2IiwiaG9zdCI6InN0cmVhbS0xNzYuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6Imd2LWdtbEJoVG0yMjhEcUR5cXFkNGciLCJpYXQiOjE3NzIxNDQ3MzIsImV4cCI6MTc3MjE0NDc5Mn0.6o6c3oGLGyRK8OBzj50mmzwupKE1hvpGkrtI99JwRJQ",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/779/radio-show-santa-maria.443c2810.jpg"
+  },
+  {
+    "id": "FM Republica",
+    "name": "FM Republica 103.1",
+    "provincia": "Catamarca",
+    "url": "https://genexservicios.com:2000/stream/fmrepublica",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/549/fm-republica.8e951a28.png"
+  },
+  {
+    "id": "Radio Pomán",
+    "name": "FM Radio Pomán 98.9",
+    "provincia": "Catamarca",
+    "url": "https://masservidor.net:8694/stream",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/768/radio-poman-989.5b04293e.png"
+  },
+  {
+    "id": "Radio Jornada",
+    "name": "Radio Jornada",
+    "provincia": "Catamarca",
+    "url": "https://streaming1.locucionar.com/proxy/radiojornada?mp=/stream",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/258/radio-jornada.dc3c93be.png"
+  },
+  {
+    "id": "Radio Flow Catamarca",
+    "name": "Radio Flow",
+    "provincia": "Catamarca",
+    "url": "https://servidor1.miradiolive.com:7127/stream",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/610/radio-flow-catamarca.157dce2b.png"
+  },
+  {
+    "id": "Activa",
+    "name": "Activa 95.5 FM",
+    "provincia": "Catamarca",
+    "url": "https://radiolinksmedia.net.ar/7088/;",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/477/radio-activa-955-fm.2a385470.png"
+  },
+  {
+    "id": "Studio 16",
+    "name": "Studio 16 FM 90.7",
+    "provincia": "Catamarca",
+    "url": "https://server4.hostradios.com/8446/stream",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/153/studio-16-fm-907.4fce3a98.png"
+  },
+  {
+    "id": "Radio Ancasti",
+    "name": "Ancasti 98.5",
+    "provincia": "Catamarca",
+    "url": "https://streaming.gostreaming.com.ar:10957/;/;type=mp3",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/956/radio-ancasti.3e40f746.jpg"
+  },
+  {
+    "id": "LTO Radio",
+    "name": "LTO Radio",
+    "provincia": "Catamarca",
+    "url": "https://stream-178.zeno.fm/53v3zysszk0uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiI1M3Yzenlzc3prMHV2IiwiaG9zdCI6InN0cmVhbS0xNzguemVuby5mbSIsInJ0dGwiOjUsImp0aSI6ImRuVlRSQzJaU0t5RFh1R2FVdHNJT0EiLCJpYXQiOjE3NzIxNDUyNzAsImV4cCI6MTc3MjE0NTMzMH0.LhcnRlMNF54WkZfXtU1UUyhpIuSYb2oFp1SrVXZ7LDs",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/169/lto-radio.66d6856a.png"
+  },
+  {
+    "id": "Mega 99.7 Catamarca",
+    "name": "Mega 99.7",
+    "provincia": "Catamarca",
+    "url": "https://ssl.radiosnethosting.com/index.php?port=8068",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/mega-san-fernando.png"
+  },
+  {
+    "id": "LRA 27 Nacional Catamarca",
+    "name": "LRA 27 Nacional",
+    "provincia": "Catamarca",
+    "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad27",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/nacional-catamarca.png"
+  },
+  {
+    "id": "Estilo FM (Fray Mamerto Esquiú)",
+    "name": "Estilo FM",
+    "provincia": "Catamarca",
+    "url": "https://streaming3.locucionar.com/proxy/estilo899?mp=/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/estilo-fray-mamerto-esquiu.png"
+  },
+  {
+    "id": "Radio Difusora del Valle FM",
+    "name": "Radio Difusora del Valle FM 103.7",
+    "provincia": "Catamarca",
+    "url": "https://streaming.evolucionstreaming.com:10994/stream/1/",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/difusora-san-fernando.png"
+  },
+  {
+    "id": "Acuario FM",
+    "name": "Acuario FM 102.1",
+    "provincia": "Catamarca",
+    "url": "https://streaming1.locucionar.com/proxy/acuariofm?mp=/stream/1/",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/acuario-tinogasta.png"
+  }
+]

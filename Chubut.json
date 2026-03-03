@@ -1,0 +1,198 @@
+[ 
+  {
+    "id": "PreviaMadryn",
+    "name": "PreviaMadryn",
+    "provincia": "Chubut",
+    "url": "https://radio02.ferozo.com/proxy/ra02001052?mp=/;",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/previamadryn.png"
+  },
+  {
+    "id": "Radio Del Mar",
+    "name": "Radio Del Mar 98.7 FM",
+    "provincia": "Chubut",
+    "url": "https://cdn.instream.audio/:9051/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/del-mar-comodoro-rivadavia.png"
+  },
+  {
+    "id": "Radio LU4",
+    "name": "Radio LU4 630 AM",
+    "provincia": "Chubut",
+    "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad42",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/lu4-comodoro-rivadavia.png"
+  },
+  {
+    "id": "Nacional Esquel",
+    "name": "Nacional Esquel 560 AM",
+    "provincia": "Chubut",
+    "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad9",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/nacional-esquel.png"
+  },
+  {
+    "id": "FM Del Lago",
+    "name": "FM Del Lago 105.5",
+    "provincia": "Chubut",
+    "url": "https://radio14.servidorderadio.net:8872/stream/1/",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/fm-del-lago-comodoro.png"
+  },
+  {
+    "id": "Radio Bahía Engaño",
+    "name": "Radio Bahía Engaño 104.5 FM",
+    "provincia": "Chubut",
+    "url": "https://sc.host-live.com/8010/stream/1/",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/bahia-rawson.png"
+  },
+  {
+    "id": "FM Mágica 94.1",
+    "name": "FM Mágica 94.1 FM",
+    "provincia": "Chubut",
+    "url": "https://streaming5.locucionar.com/proxy/fmmagica941?mp=/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/magica-comodoro-rivadavia.png"
+  },
+  {
+    "id": "Radio Más",
+    "name": "Radio Más 101.9 FM",
+    "provincia": "Chubut",
+    "url": "https://edge03.radiohdvivo.com/tresprods/mas",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/mas-puerto-madryn.png"
+  },
+  {
+    "id": "Radio 3 AM",
+    "name": "Radio 3 870 AM",
+    "provincia": "Chubut",
+    "url": "https://radio01.ferozo.com/proxy/ra01000981?mp=/stream/1/",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/3-trelew.png"
+  },
+  {
+    "id": "Paraíso 42 FM",
+    "name": "Paraíso 42 95.5 FM",
+    "provincia": "Chubut",
+    "url": "https://streaming6.locucionar.com:24140/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/paraiso-el-huyo.png"
+  },
+  {
+    "id": "Radiovisión",
+    "name": "Radiovisión 99.5 FM",
+    "provincia": "Chubut",
+    "url": "https://cdn.instream.audio/:9061/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/radiovision-comodoro-rivadavia.png"
+  },
+  {
+    "id": "FM Sol",
+    "name": "FM Sol 94.7",
+    "provincia": "Chubut",
+    "url": "https://radios.solumedia.com:6434/stream/1/",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/sol-esquel.png"
+  },
+  {
+    "id": "Alfa FM",
+    "name": "Alfa FM 101.7",
+    "provincia": "Chubut",
+    "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad39",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/alfa-comodoro-rivadavia.png"
+  },
+  {
+    "id": "FM Cielo",
+    "name": "FM Cielo 106.9",
+    "provincia": "Chubut",
+    "url": "https://streamall.alsolnet.com/radiocielo",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/cielo-comodoro-rivadavia.png"
+  },
+  {
+    "id": "La Noventa",
+    "name": "La Noventa 90.3 FM",
+    "provincia": "Chubut",
+    "url": "https://streaming2.locucionar.com/proxy/deloscerros?mp=/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/noventa-lago-puelo.png"
+  },
+  {
+    "id": "Cadena de los Andes",
+    "name": "Cadena de los Andes 96.1 FM",
+    "provincia": "Chubut",
+    "url": "https://sonic.host-live.com:10860/;",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/cadena-cholila.png"
+  },
+    {
+    "id": "Radio Vida",
+    "name": "Radio Vida 94.3 FM",
+    "provincia": "Chubut",
+    "url": "https://stream.fmvida.net/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/vida-943.png"
+  },
+  {
+    "id": "Radiocracia",
+    "name": "Radiocracia 88.3 FM",
+    "provincia": "Chubut",
+    "url": "https://server.laradio.online/proxy/infinito_04?mp=/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/radiocracia-comodoro-rivadavia.png"
+  },
+  {
+    "id": "Cadena Total",
+    "name": "Cadena Total",
+    "provincia": "Chubut",
+    "url": "https://streamall.alsolnet.com/aireurbano",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/cadena-total.png"
+  },
+  {
+    "id": "Génesis FM",
+    "name": "Génesis FM 101.5",
+    "provincia": "Chubut",
+    "url": "https://streaming1.locucionar.com/proxy/fmgenesis1015?mp=/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/genesis-sarmiento.png"
+  },
+  {
+    "id": "FM Gualamba",
+    "name": "FM Gualamba",
+    "provincia": "Chubut",
+    "url": "https://ssl.radiosnethosting.com/index.php?port=9072",
+    "logo": "https://static.mytuner.mobi/media/tvos_radios/729/fm-gualamba.9a02690b.jpg"
+  },
+  {
+    "id": "LRA 58 Nacional Río Mayo",
+    "name": "LRA 58 Nacional Río Mayo 1020 AM",
+    "provincia": "Chubut",
+    "url": "https://sa.mp3.icecast.magma.edge-access.net/sc_rad58",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/nacional-rio-mayo.png"
+  },
+  {
+    "id": "LU 20 Radio Chubut",
+    "name": "LU 20 Radio Chubut 580 AM",
+    "provincia": "Chubut",
+    "url": "https://streaming1.locucionar.com/proxy/radiochubut?mp=/stream/1/",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/chubut.png"
+  },
+  {
+    "id": "Radio Del Mar",
+    "name": "Radio Del Mar 96.3 FM",
+    "provincia": "Chubut",
+    "url": "https://cdn.instream.audio/:9051/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/del-mar-cro.png"
+  },
+  {
+    "id": "Radio Cielo",
+    "name": "Radio Cielo 88.7 FM",
+    "provincia": "Chubut",
+    "url": "https://stream-177.zeno.fm/ernvqd641k8uv?zt=eyJhbGciOiJIUzI1NiJ9.eyJzdHJlYW0iOiJlcm52cWQ2NDFrOHV2IiwiaG9zdCI6InN0cmVhbS0xNzcuemVuby5mbSIsInJ0dGwiOjUsImp0aSI6IjlsUnIyQ0pnUXZlb0NXaktyRDlZeGciLCJpYXQiOjE3NzIxNDk5MjUsImV4cCI6MTc3MjE0OTk4NX0.NiI-cjpJBYW9dpRk7kc5qk2eks79lfCbL8zlevTtyHc",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/cielo.png"
+  },
+  {
+    "id": "Radio Victoria FM",
+    "name": "Radio Victoria FM 97.9 FM",
+    "provincia": "Chubut",
+    "url": "https://streaming1.locucionar.com/proxy/fmgenesis1015?mp=/stream",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/victoria979.png"
+  },
+  {
+    "id": "LV5 Radio Sarmiento",
+    "name": "LV5 Radio Sarmiento 104.7 FM",
+    "provincia": "Chubut",
+    "url": "https://stream.arcast.tv:8443/sarmiento/sarmiento.stream/media_w1109204592_1109469.m3u8",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/lv5-radio-sarmiento.png"
+  },
+  {
+    "id": "Isonica",
+    "name": "Isonica 102.1 FM",
+    "provincia": "Chubut",
+    "url": "https://streaming01.shockmedia.com.ar/8308/stream/1/",
+    "logo": "https://cdn.instant.audio/images/logos/radioarg-com/isonica.png"
+  }
+]
